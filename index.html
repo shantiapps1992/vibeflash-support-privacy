@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeFlash - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            padding: 60px 20px 40px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .hero .icon {
+            font-size: 56px;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero .subtitle {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        .last-updated {
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.35);
+            margin-bottom: 40px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .summary-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 40px;
+        }
+
+        .summary-card h2 {
+            font-size: 18px;
+            color: #ffffff;
+            margin-bottom: 16px;
+        }
+
+        .summary-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .summary-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .summary-item .check {
+            color: #4ade80;
+            font-size: 18px;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .summary-item p {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 8px;
+            margin-top: 20px;
+        }
+
+        p {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.65);
+            margin-bottom: 12px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 12px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.65);
+            margin-bottom: 8px;
+        }
+
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .data-table th,
+        .data-table td {
+            padding: 12px 16px;
+            text-align: left;
+            font-size: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .data-table th {
+            background: rgba(255, 255, 255, 0.04);
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 600;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .data-table td {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .badge-no {
+            display: inline-block;
+            background: rgba(74, 222, 128, 0.1);
+            color: #4ade80;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 32px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            margin-top: 40px;
+        }
+
+        .footer p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .footer .app-name {
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .contact-card {
+            background: rgba(96, 165, 250, 0.06);
+            border: 1px solid rgba(96, 165, 250, 0.15);
+            border-radius: 12px;
+            padding: 20px 24px;
+            text-align: center;
+        }
+
+        .contact-card p {
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 8px;
+        }
+
+        .contact-card a {
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 48px 16px 32px;
+            }
+
+            .hero h1 {
+                font-size: 24px;
+            }
+
+            .container {
+                padding: 32px 16px 60px;
+            }
+
+            .summary-card {
+                padding: 20px;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 10px 12px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="icon">&#128294;</div>
+        <h1>VibeFlash</h1>
+        <p class="subtitle">Privacy Policy &amp; Support</p>
+    </div>
+
+    <div class="container">
+        <p class="last-updated">Last updated: March 2026</p>
+
+        <div class="summary-card">
+            <h2>The Short Version</h2>
+            <div class="summary-item">
+                <span class="check">&#10003;</span>
+                <p>We do <strong>not</strong> collect personal information</p>
+            </div>
+            <div class="summary-item">
+                <span class="check">&#10003;</span>
+                <p>Audio from Beat Sync is processed <strong>on-device only</strong> &mdash; never recorded or sent anywhere</p>
+            </div>
+            <div class="summary-item">
+                <span class="check">&#10003;</span>
+                <p>Multi-Device sync works <strong>locally</strong> via Bluetooth/Wi-Fi &mdash; no internet needed</p>
+            </div>
+            <div class="summary-item">
+                <span class="check">&#10003;</span>
+                <p>Optional tip purchases are processed by Apple &amp; RevenueCat &mdash; we never see your payment info</p>
+            </div>
+        </div>
+
+        <section>
+            <h2>About VibeFlash</h2>
+            <p>VibeFlash (&ldquo;the App&rdquo;) is a flashlight utility app developed by Shanti Barua (&ldquo;the Developer&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). This privacy policy explains what data the App accesses and how it is handled.</p>
+        </section>
+
+        <section>
+            <h2>Information We Access</h2>
+
+            <h3>1. Microphone (Beat Sync Mode)</h3>
+            <p>The Beat Sync feature uses the microphone to detect music beats in real-time. Audio is processed <strong>entirely on your device</strong> using Apple&rsquo;s AVFoundation framework. Audio is:</p>
+            <ul>
+                <li>Never recorded or stored</li>
+                <li>Never transmitted to any server</li>
+                <li>Processed in real-time and immediately discarded</li>
+            </ul>
+
+            <h3>2. Local Network (Multi-Device Sync)</h3>
+            <p>The Multi-Device feature lets you sync a small group of nearby iPhones (up to 7 devices) for a coordinated light show. It uses Apple&rsquo;s Multipeer Connectivity framework via Bluetooth and Wi-Fi Direct. This communication is:</p>
+            <ul>
+                <li>Completely local &mdash; no internet required</li>
+                <li>Only active when you choose to host or join a session</li>
+                <li>Limited to torch state data (on/off, brightness, mode)</li>
+                <li>Works best with a handful of devices nearby &mdash; perfect for friends at a party or concert</li>
+            </ul>
+
+            <h3>3. Purchase Data (Tip Jar)</h3>
+            <p>If you choose to leave an optional tip, the transaction is processed by Apple&rsquo;s App Store and RevenueCat (our purchase management service). We receive:</p>
+            <ul>
+                <li>An anonymous transaction record (no personal details)</li>
+                <li>No access to your name, email, or payment method</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Information We Do Not Collect</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Collected?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Name, email, phone number</td>
+                        <td><span class="badge-no">No</span></td>
+                    </tr>
+                    <tr>
+                        <td>Location data</td>
+                        <td><span class="badge-no">No</span></td>
+                    </tr>
+                    <tr>
+                        <td>Photos, contacts, or files</td>
+                        <td><span class="badge-no">No</span></td>
+                    </tr>
+                    <tr>
+                        <td>Browsing or search history</td>
+                        <td><span class="badge-no">No</span></td>
+                    </tr>
+                    <tr>
+                        <td>Device identifiers for advertising</td>
+                        <td><span class="badge-no">No</span></td>
+                    </tr>
+                    <tr>
+                        <td>Analytics or usage tracking</td>
+                        <td><span class="badge-no">No</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Third-Party Services</h2>
+            <p>The App uses one third-party service:</p>
+            <ul>
+                <li><strong>RevenueCat</strong> &mdash; Manages in-app purchase receipts. RevenueCat receives anonymous purchase data from Apple. No personal information is shared. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Data Retention</h2>
+            <p>We do not retain any user data. All audio processing is ephemeral and happens in real-time on your device. No data is stored on external servers.</p>
+        </section>
+
+        <section>
+            <h2>Children&rsquo;s Privacy</h2>
+            <p>VibeFlash is rated 4+ and does not knowingly collect information from children under 13. The App does not require any account or personal information to use.</p>
+        </section>
+
+        <section>
+            <h2>Changes to This Policy</h2>
+            <p>We may update this privacy policy from time to time. Any changes will be reflected in the &ldquo;Last updated&rdquo; date at the top of this page. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+        </section>
+
+        <section>
+            <h2>Contact Us</h2>
+            <div class="contact-card">
+                <p>Questions about this privacy policy?</p>
+                <a href="mailto:shantiapps1992@gmail.com?subject=VibeFlash%20Privacy%20Policy">shantiapps1992@gmail.com</a>
+            </div>
+        </section>
+
+        <div id="support" style="height: 1px; margin-top: -1px;"></div>
+
+        <div style="border-top: 2px solid rgba(255,255,255,0.08); margin: 48px 0 40px;"></div>
+
+        <div class="hero" style="background: linear-gradient(135deg, #1a2e1a 0%, #16392e 50%, #0f4660 100%); border-radius: 16px; padding: 40px 20px 32px; margin-bottom: 36px;">
+            <div class="icon">&#128161;</div>
+            <h1>Support</h1>
+            <p class="subtitle">We&rsquo;re here to help</p>
+        </div>
+
+        <section>
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="summary-card" style="margin-bottom: 16px;">
+                <h3 style="margin-top: 0;">How do I use Beat Sync?</h3>
+                <p style="margin-bottom: 0;">Select &ldquo;Beat Sync&rdquo; mode, tap the torch button, then play music near your iPhone. The flashlight will flash in sync with the beat. Make sure to allow microphone access when prompted.</p>
+            </div>
+
+            <div class="summary-card" style="margin-bottom: 16px;">
+                <h3 style="margin-top: 0;">How does Multi-Device Sync work?</h3>
+                <p style="margin-bottom: 0;">Tap the Wi-Fi icon in the top right. On one device, tap &ldquo;Host Session&rdquo;. On other devices (up to 7), tap &ldquo;Join Session&rdquo;. All devices will sync their flashlights automatically via Bluetooth/Wi-Fi &mdash; no internet needed. Make sure all devices are nearby.</p>
+            </div>
+
+            <div class="summary-card" style="margin-bottom: 16px;">
+                <h3 style="margin-top: 0;">The torch isn&rsquo;t turning on</h3>
+                <p style="margin-bottom: 0;">Make sure no other app is using the camera or flashlight. Close the Camera app if it&rsquo;s open, then try again. Note: the iPhone Simulator does not have a flashlight &mdash; test on a real device.</p>
+            </div>
+
+            <div class="summary-card" style="margin-bottom: 16px;">
+                <h3 style="margin-top: 0;">Beat Sync isn&rsquo;t detecting beats</h3>
+                <p style="margin-bottom: 0;">Check that microphone permission is granted in Settings &gt; VibeFlash &gt; Microphone. Play music at a reasonable volume near the device. Beat detection works best with music that has a clear, strong rhythm.</p>
+            </div>
+
+            <div class="summary-card" style="margin-bottom: 16px;">
+                <h3 style="margin-top: 0;">I made a tip purchase but nothing changed</h3>
+                <p style="margin-bottom: 0;">Tips are purely optional donations to support the developer &mdash; they don&rsquo;t unlock any features because every feature is already 100% free! Thank you for your generosity. If you need a refund, contact Apple Support through your purchase receipt email.</p>
+            </div>
+
+            <div class="summary-card" style="margin-bottom: 16px;">
+                <h3 style="margin-top: 0;">Is VibeFlash really free?</h3>
+                <p style="margin-bottom: 0;">Yes! Every feature in VibeFlash is completely free with no ads. The tip jar is entirely optional and just a way to support an indie developer.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Get In Touch</h2>
+            <p>Can&rsquo;t find what you need? Reach out directly and we&rsquo;ll get back to you as soon as possible.</p>
+            <div class="contact-card">
+                <p>Email us at</p>
+                <a href="mailto:shantiapps1992@gmail.com?subject=VibeFlash%20Support">shantiapps1992@gmail.com</a>
+                <p style="margin-top: 12px; margin-bottom: 0; font-size: 13px; color: rgba(255,255,255,0.35);">We typically respond within 24&ndash;48 hours</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>App Information</h2>
+            <table class="data-table">
+                <tbody>
+                    <tr>
+                        <td>App Name</td>
+                        <td>VibeFlash - LED Flashlight</td>
+                    </tr>
+                    <tr>
+                        <td>Developer</td>
+                        <td>Shanti Barua</td>
+                    </tr>
+                    <tr>
+                        <td>Version</td>
+                        <td>1.0</td>
+                    </tr>
+                    <tr>
+                        <td>Compatibility</td>
+                        <td>iOS 16+</td>
+                    </tr>
+                    <tr>
+                        <td>Price</td>
+                        <td>Free (optional tips)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="footer">
+            <p><span class="app-name">VibeFlash</span> &mdash; LED Flashlight</p>
+            <p>&copy; 2026 Shanti Barua. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
